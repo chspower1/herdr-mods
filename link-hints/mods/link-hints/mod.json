@@ -1,0 +1,13 @@
+{
+  "place": "none",
+  "title": "Link Hints",
+  "overlay": { "kind": "popup", "at": "top", "offset": 40, "width": 640, "height": 0.7 },
+  "palette": [
+    {
+      "title": "Link Hints (URL 열기)",
+      "command": "mod.open",
+      "args": { "name": "link-hints" },
+      "words": "url link hints open browser hyperlink"
+    }
+  ]
+}

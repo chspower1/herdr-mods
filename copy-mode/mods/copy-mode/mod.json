@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Copy mode",
+  "overlay": { "kind": "popup", "at": "top", "offset": 8, "width": 1, "height": 1, "frame": "none" },
+  "palette": [
+    { "title": "Copy mode", "command": "copy-mode.toggle", "args": {}, "words": "copy yank select vim visual tmux search scrollback line numbers" }
+  ]
+}

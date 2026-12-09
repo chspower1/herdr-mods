@@ -1,0 +1,6 @@
+{
+  "terminal": {
+    "ctrl-shift-[": "copy-mode.toggle",
+    "ctrl-{": "copy-mode.toggle"
+  }
+}
